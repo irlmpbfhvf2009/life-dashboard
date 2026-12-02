@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 04:30",
+  "updated_at": "2026-12-02 12:59",
   "windows": [
     5,
     10,
@@ -189,7 +189,7 @@
           "exit_day": 9
         }
       },
-      "last_return_pct": -17.2,
+      "last_return_pct": -15.12,
       "status_overall": "evaluated"
     },
     {
@@ -240,7 +240,7 @@
           "exit_day": 3
         }
       },
-      "last_return_pct": -24.3,
+      "last_return_pct": -16.2,
       "status_overall": "evaluated"
     },
     {
@@ -291,7 +291,7 @@
           "exit_day": 1
         }
       },
-      "last_return_pct": -35.89,
+      "last_return_pct": -30.0,
       "status_overall": "evaluated"
     },
     {
@@ -342,7 +342,7 @@
           "exit_day": 7
         }
       },
-      "last_return_pct": -10.31,
+      "last_return_pct": -13.4,
       "status_overall": "evaluated"
     },
     {
@@ -393,7 +393,7 @@
           "exit_day": 4
         }
       },
-      "last_return_pct": -39.3,
+      "last_return_pct": -35.82,
       "status_overall": "evaluated"
     },
     {
@@ -444,7 +444,7 @@
           "exit_day": 4
         }
       },
-      "last_return_pct": -61.98,
+      "last_return_pct": -58.72,
       "status_overall": "evaluated"
     },
     {
@@ -495,7 +495,7 @@
           "exit_day": 1
         }
       },
-      "last_return_pct": 109.57,
+      "last_return_pct": 120.87,
       "status_overall": "evaluated"
     }
   ]
