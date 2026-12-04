@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 17:24",
+  "updated_at": "2026-12-05 00:24",
   "total": 2,
   "stocks": [
     {
@@ -13,7 +13,7 @@
       "ma20": 57.99,
       "ma60": 54.82,
       "ma240": 54.47,
-      "foreign_lots": -954,
+      "foreign_lots": 708,
       "trust_lots": 0,
       "ret_20d": 22.35,
       "ret_60d": 26.83,
@@ -24,6 +24,7 @@
         "站上年線",
         "中長多排列",
         "站上季線",
+        "外資買超",
         "強於大盤"
       ],
       "ohlc": [
@@ -448,12 +449,12 @@
           65.7
         ]
       ],
-      "score": 65.0,
+      "score": 70.0,
       "fundamentals": {
-        "pe": 19.79,
-        "pb": 2.94,
-        "dividend_yield": 4.26,
-        "valuation_date": "2026-12-03",
+        "pe": 19.73,
+        "pb": 2.93,
+        "dividend_yield": 4.27,
+        "valuation_date": "2026-12-04",
         "eps": 0.87,
         "gross_margin": 25.29,
         "op_margin": 4.39,
@@ -468,27 +469,27 @@
         "fund_pass": true
       },
       "sentiment": {
-        "margin_balance": 2419,
-        "margin_change_pct": 12.1,
-        "short_balance": 23,
-        "short_margin_ratio": 1.0,
+        "margin_balance": 2613,
+        "margin_change_pct": 8.0,
+        "short_balance": 44,
+        "short_margin_ratio": 1.7,
         "flags": []
       },
       "industry": {
         "name": "資訊服務",
-        "avg_change_pct": 6.03,
-        "market_avg_pct": 3.55,
+        "avg_change_pct": 7.45,
+        "market_avg_pct": 3.73,
         "rank": 2,
         "total": 31,
-        "peers": 6,
+        "peers": 5,
         "strength": "強勢族群"
       },
-      "composite_score": 76.7,
+      "composite_score": 83.9,
       "score_breakdown": {
         "chips": 50.0,
         "tech": 95.8,
         "basic": 75.0,
-        "value": 66.7,
+        "value": 100.0,
         "quality_penalty": 1.0,
         "quality_flags": [],
         "industry_factor": 1.08,
@@ -565,19 +566,19 @@
         ],
         "fin_trend": "改善",
         "valuation_5y": {
-          "pe_now": 19.79,
-          "pb_now": 2.94,
-          "yield_now": 4.26,
+          "pe_now": 19.73,
+          "pb_now": 2.93,
+          "yield_now": 4.27,
           "pe_low": 10.1,
           "pe_high": 31.5,
           "pe_pctile": 45.0,
           "verdict": "合理"
         },
         "inst_20d": {
-          "foreign_net": 5240,
+          "foreign_net": 3743,
           "trust_net": 0,
-          "dealer_net": 12,
-          "foreign_streak": 1,
+          "dealer_net": 19,
+          "foreign_streak": 0,
           "days": 20,
           "pattern": "混亂"
         }
@@ -596,14 +597,14 @@
       "name": "零壹",
       "price": 138.0,
       "change_pct": 5.34,
-      "volume_ratio": 1.34,
+      "volume_ratio": 1.33,
       "rsi": 62.9,
       "ma5": 127.8,
       "ma20": 121.58,
       "ma60": 119.81,
       "ma240": 109.57,
-      "foreign_lots": -125,
-      "trust_lots": -3,
+      "foreign_lots": -1032,
+      "trust_lots": 50,
       "ret_20d": 22.12,
       "ret_60d": 23.77,
       "rs_20d": 21.0,
@@ -613,6 +614,7 @@
         "站上年線",
         "中長多排列",
         "站上季線",
+        "投信買超",
         "強於大盤"
       ],
       "ohlc": [
@@ -1037,12 +1039,12 @@
           138.0
         ]
       ],
-      "score": 35.0,
+      "score": 30.0,
       "fundamentals": {
-        "pe": 18.45,
-        "pb": 4.08,
-        "dividend_yield": 3.99,
-        "valuation_date": "2026-12-03",
+        "pe": 20.25,
+        "pb": 4.48,
+        "dividend_yield": 3.63,
+        "valuation_date": "2026-12-04",
         "eps": 2.19,
         "gross_margin": 10.56,
         "op_margin": 5.4,
@@ -1057,27 +1059,27 @@
         "fund_pass": true
       },
       "sentiment": {
-        "margin_balance": 2955,
-        "margin_change_pct": 0.9,
-        "short_balance": 57,
+        "margin_balance": 3304,
+        "margin_change_pct": 11.8,
+        "short_balance": 64,
         "short_margin_ratio": 1.9,
         "flags": []
       },
       "industry": {
         "name": "資訊服務",
-        "avg_change_pct": 6.03,
-        "market_avg_pct": 3.55,
+        "avg_change_pct": 7.45,
+        "market_avg_pct": 3.73,
         "rank": 2,
         "total": 31,
-        "peers": 6,
+        "peers": 5,
         "strength": "強勢族群"
       },
-      "composite_score": 49.9,
+      "composite_score": 42.7,
       "score_breakdown": {
         "chips": 50.0,
         "tech": 48.2,
         "basic": 50.0,
-        "value": 33.3,
+        "value": 0.0,
         "quality_penalty": 1.0,
         "quality_flags": [],
         "industry_factor": 1.08,
@@ -1154,19 +1156,19 @@
         ],
         "fin_trend": "改善",
         "valuation_5y": {
-          "pe_now": 18.45,
-          "pb_now": 4.08,
-          "yield_now": 3.99,
+          "pe_now": 20.25,
+          "pb_now": 4.48,
+          "yield_now": 3.63,
           "pe_low": 9.6,
           "pe_high": 36.6,
-          "pe_pctile": 33.0,
-          "verdict": "偏低"
+          "pe_pctile": 39.0,
+          "verdict": "合理"
         },
         "inst_20d": {
-          "foreign_net": 3062,
-          "trust_net": 449,
-          "dealer_net": 662,
-          "foreign_streak": 0,
+          "foreign_net": 5379,
+          "trust_net": 467,
+          "dealer_net": 700,
+          "foreign_streak": 1,
           "days": 20,
           "pattern": "偏多"
         }
