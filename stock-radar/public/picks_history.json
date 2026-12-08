@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 05:00",
+  "updated_at": "2026-12-09 03:46",
   "picks": [
     {
       "date": "2026-06-16",
@@ -56873,6 +56873,215 @@
         "inst20d": "混亂",
         "industry": "弱勢族群",
         "margin_chg": 0.7,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "code": "2849",
+      "name": "安泰銀",
+      "entry_price": 16.6,
+      "score": 61.6,
+      "signals": {
+        "composite": 61.6,
+        "breakdown": {
+          "chips": 50.9,
+          "tech": 68.7,
+          "basic": 44.9,
+          "value": 91.5,
+          "quality_penalty": 0.92,
+          "quality_flags": [
+            "負債偏高"
+          ],
+          "industry_factor": 1.08,
+          "industry_strength": "強勢族群",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 61.8,
+        "change_pct": 5.4,
+        "foreign_lots": 551,
+        "trust_lots": 0,
+        "pe": 17.06,
+        "fin_trend": "惡化",
+        "val5y": "偏低",
+        "inst20d": "混亂",
+        "industry": "強勢族群",
+        "margin_chg": 7.2,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "code": "6416",
+      "name": "瑞祺電通",
+      "entry_price": 123.5,
+      "score": 60.5,
+      "signals": {
+        "composite": 60.5,
+        "breakdown": {
+          "chips": 35.7,
+          "tech": 53.8,
+          "basic": 61.1,
+          "value": 83.2,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.08,
+          "industry_strength": "強勢族群",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 56.6,
+        "change_pct": -7.84,
+        "foreign_lots": -483,
+        "trust_lots": 0,
+        "pe": 18.48,
+        "fin_trend": "改善",
+        "val5y": "偏低",
+        "inst20d": "偏多",
+        "industry": "強勢族群",
+        "margin_chg": 4.7,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "code": "2480",
+      "name": "敦陽科",
+      "entry_price": 187.5,
+      "score": 57.5,
+      "signals": {
+        "composite": 57.5,
+        "breakdown": {
+          "chips": 43.1,
+          "tech": 41.9,
+          "basic": 60.1,
+          "value": 95.5,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.0,
+          "industry_strength": "隨大盤",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 53.0,
+        "change_pct": -9.42,
+        "foreign_lots": 84,
+        "trust_lots": -3,
+        "pe": 20.36,
+        "fin_trend": "持平",
+        "val5y": "偏高",
+        "inst20d": "偏多",
+        "industry": "隨大盤",
+        "margin_chg": -8.9,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "code": "6446",
+      "name": "藥華藥",
+      "entry_price": 1240.0,
+      "score": 55.2,
+      "signals": {
+        "composite": 55.2,
+        "breakdown": {
+          "chips": 87.3,
+          "tech": 39.1,
+          "basic": 100.0,
+          "value": 56.2,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 0.9,
+          "industry_strength": "弱勢族群",
+          "margin_chase_penalty": 0.85,
+          "profile": "balanced"
+        },
+        "rsi": 51.4,
+        "change_pct": -0.8,
+        "foreign_lots": -311,
+        "trust_lots": 169,
+        "pe": 60.02,
+        "fin_trend": "改善",
+        "val5y": "偏低",
+        "inst20d": "偏多",
+        "industry": "弱勢族群",
+        "margin_chg": 0.4,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "code": "2468",
+      "name": "華經",
+      "entry_price": 72.5,
+      "score": 35.0,
+      "signals": {
+        "composite": 35.0,
+        "breakdown": {
+          "chips": 0.9,
+          "tech": 56.1,
+          "basic": 46.9,
+          "value": 75.7,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.0,
+          "industry_strength": "隨大盤",
+          "margin_chase_penalty": 0.85,
+          "profile": "balanced"
+        },
+        "rsi": 58.5,
+        "change_pct": -3.72,
+        "foreign_lots": -2848,
+        "trust_lots": 0,
+        "pe": 50.07,
+        "fin_trend": "惡化",
+        "val5y": "合理",
+        "inst20d": "混亂",
+        "industry": "隨大盤",
+        "margin_chg": 8.7,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "code": "2466",
+      "name": "冠西電",
+      "entry_price": 404.5,
+      "score": 19.8,
+      "signals": {
+        "composite": 19.8,
+        "breakdown": {
+          "chips": 43.3,
+          "tech": 73.6,
+          "basic": 12.3,
+          "value": 0.0,
+          "quality_penalty": 0.637,
+          "quality_flags": [
+            "EPS為負",
+            "淨利率為負"
+          ],
+          "industry_factor": 0.9,
+          "industry_strength": "弱勢族群",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 56.2,
+        "change_pct": 2.02,
+        "foreign_lots": 95,
+        "trust_lots": -3,
+        "pe": 0.0,
+        "fin_trend": "惡化",
+        "val5y": "資料不足",
+        "inst20d": "混亂",
+        "industry": "弱勢族群",
+        "margin_chg": -1.6,
         "attn_mom": null,
         "attn_trend": null
       }
