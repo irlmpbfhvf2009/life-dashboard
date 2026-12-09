@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 03:46",
+  "updated_at": "2026-12-10 06:45",
   "picks": [
     {
       "date": "2026-06-16",
@@ -57082,6 +57082,77 @@
         "inst20d": "混亂",
         "industry": "弱勢族群",
         "margin_chg": -1.6,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "code": "2395",
+      "name": "研華",
+      "entry_price": 673.0,
+      "score": 67.4,
+      "signals": {
+        "composite": 67.4,
+        "breakdown": {
+          "chips": 100.0,
+          "tech": 43.7,
+          "basic": 100.0,
+          "value": 66.7,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.0,
+          "industry_strength": "隨大盤",
+          "margin_chase_penalty": 0.85,
+          "profile": "balanced"
+        },
+        "rsi": 60.1,
+        "change_pct": 2.91,
+        "foreign_lots": -1425,
+        "trust_lots": 780,
+        "pe": 34.08,
+        "fin_trend": "改善",
+        "val5y": "合理",
+        "inst20d": "混亂",
+        "industry": "隨大盤",
+        "margin_chg": 4.3,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "code": "3701",
+      "name": "大眾控",
+      "entry_price": 65.2,
+      "score": 16.8,
+      "signals": {
+        "composite": 16.8,
+        "breakdown": {
+          "chips": 0.0,
+          "tech": 97.6,
+          "basic": 0.0,
+          "value": 33.3,
+          "quality_penalty": 0.637,
+          "quality_flags": [
+            "EPS為負",
+            "淨利率為負"
+          ],
+          "industry_factor": 1.0,
+          "industry_strength": "隨大盤",
+          "margin_chase_penalty": 0.85,
+          "profile": "balanced"
+        },
+        "rsi": 56.1,
+        "change_pct": 1.72,
+        "foreign_lots": -1546,
+        "trust_lots": 0,
+        "pe": 0.0,
+        "fin_trend": "改善",
+        "val5y": "資料不足",
+        "inst20d": "混亂",
+        "industry": "隨大盤",
+        "margin_chg": 0.9,
         "attn_mom": null,
         "attn_trend": null
       }
