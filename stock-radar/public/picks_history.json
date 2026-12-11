@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 06:45",
+  "updated_at": "2026-12-11 08:38",
   "picks": [
     {
       "date": "2026-06-16",
@@ -57153,6 +57153,216 @@
         "inst20d": "混亂",
         "industry": "隨大盤",
         "margin_chg": 0.9,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "code": "2006",
+      "name": "東和鋼鐵",
+      "entry_price": 90.1,
+      "score": 71.9,
+      "signals": {
+        "composite": 71.9,
+        "breakdown": {
+          "chips": 94.7,
+          "tech": 67.2,
+          "basic": 63.9,
+          "value": 93.7,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 0.9,
+          "industry_strength": "弱勢族群",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 63.9,
+        "change_pct": 5.26,
+        "foreign_lots": 110,
+        "trust_lots": 727,
+        "pe": 10.75,
+        "fin_trend": "持平",
+        "val5y": "偏高",
+        "inst20d": "混亂",
+        "industry": "弱勢族群",
+        "margin_chg": -2.9,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "code": "4961",
+      "name": "天鈺",
+      "entry_price": 183.5,
+      "score": 70.1,
+      "signals": {
+        "composite": 70.1,
+        "breakdown": {
+          "chips": 59.9,
+          "tech": 51.3,
+          "basic": 80.5,
+          "value": 95.8,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.0,
+          "industry_strength": "隨大盤",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 56.6,
+        "change_pct": 2.51,
+        "foreign_lots": 341,
+        "trust_lots": 120,
+        "pe": 17.07,
+        "fin_trend": "改善",
+        "val5y": "合理",
+        "inst20d": "偏多",
+        "industry": "隨大盤",
+        "margin_chg": -1.8,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "code": "2049",
+      "name": "上銀",
+      "entry_price": 319.0,
+      "score": 64.0,
+      "signals": {
+        "composite": 64.0,
+        "breakdown": {
+          "chips": 55.9,
+          "tech": 48.6,
+          "basic": 79.3,
+          "value": 52.6,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.08,
+          "industry_strength": "強勢族群",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 57.8,
+        "change_pct": 3.74,
+        "foreign_lots": -391,
+        "trust_lots": 312,
+        "pe": 36.17,
+        "fin_trend": "改善",
+        "val5y": "偏低",
+        "inst20d": "混亂",
+        "industry": "強勢族群",
+        "margin_chg": 9.3,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "code": "3044",
+      "name": "健鼎",
+      "entry_price": 518.0,
+      "score": 52.6,
+      "signals": {
+        "composite": 52.6,
+        "breakdown": {
+          "chips": 48.2,
+          "tech": 68.6,
+          "basic": 81.8,
+          "value": 49.3,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.0,
+          "industry_strength": "隨大盤",
+          "margin_chase_penalty": 0.85,
+          "profile": "balanced"
+        },
+        "rsi": 52.7,
+        "change_pct": -3.0,
+        "foreign_lots": 264,
+        "trust_lots": -30,
+        "pe": 17.46,
+        "fin_trend": "改善",
+        "val5y": "合理",
+        "inst20d": "混亂",
+        "industry": "隨大盤",
+        "margin_chg": 7.6,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "code": "2413",
+      "name": "環科",
+      "entry_price": 57.3,
+      "score": 18.6,
+      "signals": {
+        "composite": 18.6,
+        "breakdown": {
+          "chips": 18.6,
+          "tech": 56.7,
+          "basic": 19.3,
+          "value": 49.4,
+          "quality_penalty": 0.637,
+          "quality_flags": [
+            "EPS為負",
+            "淨利率為負"
+          ],
+          "industry_factor": 1.0,
+          "industry_strength": "隨大盤",
+          "margin_chase_penalty": 0.85,
+          "profile": "balanced"
+        },
+        "rsi": 57.0,
+        "change_pct": 0.53,
+        "foreign_lots": -1121,
+        "trust_lots": 0,
+        "pe": 19.83,
+        "fin_trend": "惡化",
+        "val5y": "偏低",
+        "inst20d": "混亂",
+        "industry": "隨大盤",
+        "margin_chg": 5.5,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "code": "3701",
+      "name": "大眾控",
+      "entry_price": 65.0,
+      "score": 10.2,
+      "signals": {
+        "composite": 10.2,
+        "breakdown": {
+          "chips": 2.0,
+          "tech": 72.7,
+          "basic": 0.0,
+          "value": 11.1,
+          "quality_penalty": 0.637,
+          "quality_flags": [
+            "EPS為負",
+            "淨利率為負"
+          ],
+          "industry_factor": 0.9,
+          "industry_strength": "弱勢族群",
+          "margin_chase_penalty": 0.85,
+          "profile": "balanced"
+        },
+        "rsi": 55.9,
+        "change_pct": -0.31,
+        "foreign_lots": -1846,
+        "trust_lots": 0,
+        "pe": 0.0,
+        "fin_trend": "改善",
+        "val5y": "資料不足",
+        "inst20d": "混亂",
+        "industry": "弱勢族群",
+        "margin_chg": 1.5,
         "attn_mom": null,
         "attn_trend": null
       }
