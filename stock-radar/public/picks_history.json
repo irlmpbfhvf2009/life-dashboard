@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 08:49",
+  "updated_at": "2026-12-15 12:02",
   "picks": [
     {
       "date": "2026-06-16",
@@ -57363,6 +57363,108 @@
         "inst20d": "混亂",
         "industry": "弱勢族群",
         "margin_chg": 1.5,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "code": "2453",
+      "name": "凌群",
+      "entry_price": 64.5,
+      "score": 83.2,
+      "signals": {
+        "composite": 83.2,
+        "breakdown": {
+          "chips": 75.0,
+          "tech": 97.5,
+          "basic": 55.8,
+          "value": 81.3,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.08,
+          "industry_strength": "強勢族群",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 58.6,
+        "change_pct": 1.42,
+        "foreign_lots": -21,
+        "trust_lots": 0,
+        "pe": 19.16,
+        "fin_trend": "改善",
+        "val5y": "合理",
+        "inst20d": "混亂",
+        "industry": "強勢族群",
+        "margin_chg": 2.1,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "code": "2480",
+      "name": "敦陽科",
+      "entry_price": 189.0,
+      "score": 67.8,
+      "signals": {
+        "composite": 67.8,
+        "breakdown": {
+          "chips": 67.8,
+          "tech": 95.0,
+          "basic": 50.0,
+          "value": 30.7,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.08,
+          "industry_strength": "強勢族群",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 53.1,
+        "change_pct": 0.53,
+        "foreign_lots": -80,
+        "trust_lots": 0,
+        "pe": 20.3,
+        "fin_trend": "持平",
+        "val5y": "偏高",
+        "inst20d": "混亂",
+        "industry": "強勢族群",
+        "margin_chg": -0.6,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "code": "6166",
+      "name": "凌華",
+      "entry_price": 105.0,
+      "score": 43.8,
+      "signals": {
+        "composite": 43.8,
+        "breakdown": {
+          "chips": 25.0,
+          "tech": 43.6,
+          "basic": 79.1,
+          "value": 66.5,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.0,
+          "industry_strength": "隨大盤",
+          "margin_chase_penalty": 0.85,
+          "profile": "balanced"
+        },
+        "rsi": 59.8,
+        "change_pct": 5.0,
+        "foreign_lots": -430,
+        "trust_lots": 0,
+        "pe": 17.7,
+        "fin_trend": "改善",
+        "val5y": "偏低",
+        "inst20d": "混亂",
+        "industry": "隨大盤",
+        "margin_chg": 7.2,
         "attn_mom": null,
         "attn_trend": null
       }
