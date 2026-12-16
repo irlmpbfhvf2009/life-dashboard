@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 12:02",
+  "updated_at": "2026-12-16 11:10",
   "picks": [
     {
       "date": "2026-06-16",
@@ -57465,6 +57465,40 @@
         "inst20d": "混亂",
         "industry": "隨大盤",
         "margin_chg": 7.2,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "code": "3149",
+      "name": "正達",
+      "entry_price": 66.9,
+      "score": 57.2,
+      "signals": {
+        "composite": 57.2,
+        "breakdown": {
+          "chips": 50.0,
+          "tech": 66.5,
+          "basic": 62.5,
+          "value": 50.0,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.0,
+          "industry_strength": "隨大盤",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 56.4,
+        "change_pct": 3.56,
+        "foreign_lots": 1234,
+        "trust_lots": -21,
+        "pe": 68.72,
+        "fin_trend": "改善",
+        "val5y": "偏高",
+        "inst20d": "偏多",
+        "industry": "隨大盤",
+        "margin_chg": -1.4,
         "attn_mom": null,
         "attn_trend": null
       }
