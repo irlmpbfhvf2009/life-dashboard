@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 02:22",
+  "updated_at": "2026-12-17 22:37",
   "picks": [
     {
       "date": "2026-06-16",
@@ -57635,6 +57635,176 @@
         "inst20d": "混亂",
         "industry": "強勢族群",
         "margin_chg": 7.0,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "code": "6526",
+      "name": "達發",
+      "entry_price": 767.0,
+      "score": 75.0,
+      "signals": {
+        "composite": 75.0,
+        "breakdown": {
+          "chips": 55.8,
+          "tech": 60.6,
+          "basic": 97.0,
+          "value": 66.6,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.08,
+          "industry_strength": "強勢族群",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 57.5,
+        "change_pct": 1.19,
+        "foreign_lots": 436,
+        "trust_lots": 56,
+        "pe": 39.99,
+        "fin_trend": "改善",
+        "val5y": "偏低",
+        "inst20d": "偏多",
+        "industry": "強勢族群",
+        "margin_chg": 0.0,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "code": "3035",
+      "name": "智原",
+      "entry_price": 192.5,
+      "score": 63.5,
+      "signals": {
+        "composite": 63.5,
+        "breakdown": {
+          "chips": 50.0,
+          "tech": 45.3,
+          "basic": 71.5,
+          "value": 73.1,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.08,
+          "industry_strength": "強勢族群",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 55.9,
+        "change_pct": 4.05,
+        "foreign_lots": 4969,
+        "trust_lots": 0,
+        "pe": 63.53,
+        "fin_trend": "改善",
+        "val5y": "合理",
+        "inst20d": "偏多",
+        "industry": "強勢族群",
+        "margin_chg": -1.5,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "code": "3661",
+      "name": "世芯-KY",
+      "entry_price": 4480.0,
+      "score": 62.1,
+      "signals": {
+        "composite": 62.1,
+        "breakdown": {
+          "chips": 42.9,
+          "tech": 75.0,
+          "basic": 64.2,
+          "value": 49.3,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.08,
+          "industry_strength": "強勢族群",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 60.0,
+        "change_pct": -0.33,
+        "foreign_lots": -159,
+        "trust_lots": 48,
+        "pe": 49.59,
+        "fin_trend": "改善",
+        "val5y": "偏低",
+        "inst20d": "偏多",
+        "industry": "強勢族群",
+        "margin_chg": 12.1,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "code": "4155",
+      "name": "訊映",
+      "entry_price": 18.55,
+      "score": 54.3,
+      "signals": {
+        "composite": 54.3,
+        "breakdown": {
+          "chips": 2.4,
+          "tech": 64.2,
+          "basic": 55.9,
+          "value": 97.4,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.08,
+          "industry_strength": "強勢族群",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 64.9,
+        "change_pct": 4.8,
+        "foreign_lots": 91,
+        "trust_lots": 0,
+        "pe": 9.23,
+        "fin_trend": "改善",
+        "val5y": "偏低",
+        "inst20d": "混亂",
+        "industry": "強勢族群",
+        "margin_chg": 3.4,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "code": "2332",
+      "name": "友訊",
+      "entry_price": 18.95,
+      "score": 40.5,
+      "signals": {
+        "composite": 40.5,
+        "breakdown": {
+          "chips": 10.2,
+          "tech": 67.8,
+          "basic": 45.4,
+          "value": 30.7,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.08,
+          "industry_strength": "強勢族群",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 58.5,
+        "change_pct": 2.16,
+        "foreign_lots": 883,
+        "trust_lots": 0,
+        "pe": 0.0,
+        "fin_trend": "改善",
+        "val5y": "資料不足",
+        "inst20d": "混亂",
+        "industry": "強勢族群",
+        "margin_chg": 3.9,
         "attn_mom": null,
         "attn_trend": null
       }
