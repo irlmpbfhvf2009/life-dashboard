@@ -1,50 +1,88 @@
 {
-  "updated_at": "2026-12-22 01:12",
+  "updated_at": "2026-12-22 23:17",
   "stocks": {
-    "3029": {
-      "code": "3029",
-      "pe": 22.93,
-      "pb": 5.07,
-      "dividend_yield": 3.21,
-      "valuation_date": "2026-12-21",
-      "eps": 2.19,
-      "gross_margin": 10.56,
-      "op_margin": 5.4,
-      "net_margin": 4.56,
+    "6446": {
+      "code": "6446",
+      "pe": 60.47,
+      "pb": 13.42,
+      "dividend_yield": 0.19,
+      "valuation_date": "2026-12-22",
+      "eps": 7.08,
+      "gross_margin": 96.84,
+      "op_margin": 40.32,
+      "net_margin": 37.67,
       "report_date": "2026-09-30",
-      "debt_ratio": 64.56,
-      "roe_approx": 6.22,
+      "debt_ratio": 16.76,
+      "roe_approx": 7.14,
+      "tags": [
+        "獲利",
+        "高ROE",
+        "高毛利",
+        "低負債"
+      ],
+      "fund_pass": false
+    },
+    "2480": {
+      "code": "2480",
+      "pe": 22.25,
+      "pb": 6.11,
+      "dividend_yield": 3.79,
+      "valuation_date": "2026-12-22",
+      "eps": 2.28,
+      "gross_margin": 22.72,
+      "op_margin": 11.11,
+      "net_margin": 9.45,
+      "report_date": "2026-09-30",
+      "debt_ratio": 68.61,
+      "roe_approx": 6.75,
       "tags": [
         "獲利",
         "高ROE"
       ],
       "fund_pass": true
     },
-    "2033": {
-      "code": "2033",
-      "pe": 344.0,
-      "pb": 5.19,
-      "dividend_yield": 0.0,
-      "valuation_date": "2026-12-21",
-      "eps": 0.04,
-      "gross_margin": 11.07,
-      "op_margin": -0.04,
-      "net_margin": 2.35,
+    "6214": {
+      "code": "6214",
+      "pe": 21.68,
+      "pb": 3.11,
+      "dividend_yield": 2.8,
+      "valuation_date": "2026-12-22",
+      "eps": 1.23,
+      "gross_margin": 15.14,
+      "op_margin": 2.83,
+      "net_margin": 1.97,
       "report_date": "2026-09-30",
-      "debt_ratio": 10.03,
-      "roe_approx": 0.23,
+      "debt_ratio": 54.88,
+      "roe_approx": 1.88,
       "tags": [
-        "獲利",
-        "低負債"
+        "獲利"
+      ],
+      "fund_pass": true
+    },
+    "6414": {
+      "code": "6414",
+      "pe": 15.01,
+      "pb": 2.23,
+      "dividend_yield": 3.69,
+      "valuation_date": "2026-12-22",
+      "eps": 7.81,
+      "gross_margin": 19.53,
+      "op_margin": 6.11,
+      "net_margin": 5.1,
+      "report_date": "2026-09-30",
+      "debt_ratio": 70.03,
+      "roe_approx": 4.19,
+      "tags": [
+        "獲利"
       ],
       "fund_pass": false
     },
     "4916": {
       "code": "4916",
-      "pe": 14.61,
-      "pb": 3.62,
-      "dividend_yield": 0.45,
-      "valuation_date": "2026-12-21",
+      "pe": 14.8,
+      "pb": 3.67,
+      "dividend_yield": 0.44,
+      "valuation_date": "2026-12-22",
       "eps": 1.5,
       "gross_margin": 21.99,
       "op_margin": 13.09,
@@ -59,161 +97,60 @@
       ],
       "fund_pass": true
     },
-    "6579": {
-      "code": "6579",
-      "pe": 19.69,
-      "pb": 2.67,
-      "dividend_yield": 2.25,
-      "valuation_date": "2026-12-21",
-      "eps": 3.1,
-      "gross_margin": 31.96,
-      "op_margin": 10.74,
-      "net_margin": 14.99,
+    "2332": {
+      "code": "2332",
+      "pe": 0.0,
+      "pb": 1.45,
+      "dividend_yield": 0.0,
+      "valuation_date": "2026-12-22",
+      "eps": 0.17,
+      "gross_margin": 22.93,
+      "op_margin": 1.67,
+      "net_margin": 4.21,
       "report_date": "2026-09-30",
-      "debt_ratio": 22.41,
-      "roe_approx": 3.37,
-      "tags": [
-        "獲利",
-        "高毛利",
-        "低負債"
-      ],
-      "fund_pass": true
-    },
-    "2480": {
-      "code": "2480",
-      "pe": 22.62,
-      "pb": 6.21,
-      "dividend_yield": 3.72,
-      "valuation_date": "2026-12-21",
-      "eps": 2.28,
-      "gross_margin": 22.72,
-      "op_margin": 11.11,
-      "net_margin": 9.45,
-      "report_date": "2026-09-30",
-      "debt_ratio": 68.61,
-      "roe_approx": 6.75,
-      "tags": [
-        "獲利",
-        "高ROE"
-      ],
-      "fund_pass": true
-    },
-    "3035": {
-      "code": "3035",
-      "pe": 66.01,
-      "pb": 2.89,
-      "dividend_yield": 0.9,
-      "valuation_date": "2026-12-21",
-      "eps": 1.07,
-      "gross_margin": 42.5,
-      "op_margin": 5.85,
-      "net_margin": 10.06,
-      "report_date": "2026-09-30",
-      "debt_ratio": 28.19,
-      "roe_approx": 1.95,
-      "tags": [
-        "獲利",
-        "高毛利",
-        "低負債"
-      ],
-      "fund_pass": false
-    },
-    "2006": {
-      "code": "2006",
-      "pe": 10.49,
-      "pb": 1.78,
-      "dividend_yield": 4.89,
-      "valuation_date": "2026-12-21",
-      "eps": 2.4,
-      "gross_margin": 18.26,
-      "op_margin": 12.93,
-      "net_margin": 11.2,
-      "report_date": "2026-09-30",
-      "debt_ratio": 34.73,
-      "roe_approx": 4.89,
-      "tags": [
-        "獲利",
-        "低負債",
-        "殖利率>4%",
-        "本益比偏低"
-      ],
-      "fund_pass": true
-    },
-    "4961": {
-      "code": "4961",
-      "pe": 18.42,
-      "pb": 1.34,
-      "dividend_yield": 3.9,
-      "valuation_date": "2026-12-21",
-      "eps": 4.08,
-      "gross_margin": 29.51,
-      "op_margin": 12.89,
-      "net_margin": 11.7,
-      "report_date": "2026-09-30",
-      "debt_ratio": 17.21,
-      "roe_approx": 3.12,
+      "debt_ratio": 31.45,
+      "roe_approx": 1.42,
       "tags": [
         "獲利",
         "低負債"
       ],
       "fund_pass": true
     },
-    "4155": {
-      "code": "4155",
-      "pe": 9.38,
-      "pb": 0.96,
-      "dividend_yield": 1.59,
-      "valuation_date": "2026-12-21",
-      "eps": 0.73,
-      "gross_margin": 35.48,
-      "op_margin": 22.07,
-      "net_margin": 17.46,
+    "2634": {
+      "code": "2634",
+      "pe": 22.37,
+      "pb": 2.81,
+      "dividend_yield": 1.38,
+      "valuation_date": "2026-12-22",
+      "eps": 0.67,
+      "gross_margin": 12.58,
+      "op_margin": 8.85,
+      "net_margin": 6.63,
       "report_date": "2026-09-30",
-      "debt_ratio": 39.27,
-      "roe_approx": 3.92,
-      "tags": [
-        "獲利",
-        "高毛利",
-        "低負債",
-        "本益比偏低"
-      ],
-      "fund_pass": true
-    },
-    "3045": {
-      "code": "3045",
-      "pe": 23.18,
-      "pb": 4.39,
-      "dividend_yield": 3.72,
-      "valuation_date": "2026-12-21",
-      "eps": 1.4,
-      "gross_margin": 21.56,
-      "op_margin": 11.68,
-      "net_margin": 9.16,
-      "report_date": "2026-09-30",
-      "debt_ratio": 59.44,
-      "roe_approx": 4.76,
+      "debt_ratio": 63.58,
+      "roe_approx": 3.31,
       "tags": [
         "獲利"
       ],
       "fund_pass": true
     },
-    "7799": {
-      "code": "7799",
-      "pe": 0.0,
-      "pb": 7.17,
-      "dividend_yield": 0.0,
-      "valuation_date": "2026-12-21",
-      "eps": -0.74,
-      "gross_margin": -827.85,
-      "op_margin": -10555.76,
-      "net_margin": -8161.04,
+    "4566": {
+      "code": "4566",
+      "pe": 28.38,
+      "pb": 1.58,
+      "dividend_yield": 0.9,
+      "valuation_date": "2026-12-22",
+      "eps": 1.08,
+      "gross_margin": 23.15,
+      "op_margin": 7.23,
+      "net_margin": 6.31,
       "report_date": "2026-09-30",
-      "debt_ratio": 10.4,
-      "roe_approx": -1.06,
+      "debt_ratio": 56.18,
+      "roe_approx": 2.1,
       "tags": [
-        "低負債"
+        "獲利"
       ],
-      "fund_pass": false
+      "fund_pass": true
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 01:12",
+  "updated_at": "2026-12-22 23:18",
   "picks": [
     {
       "date": "2026-06-16",
@@ -58420,6 +58420,210 @@
         "inst20d": null,
         "industry": "強勢族群",
         "margin_chg": 8.7,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "code": "6446",
+      "name": "藥華藥",
+      "entry_price": 1325.0,
+      "score": 79.1,
+      "signals": {
+        "composite": 79.1,
+        "breakdown": {
+          "chips": 82.8,
+          "tech": 65.6,
+          "basic": 100.0,
+          "value": 34.8,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.08,
+          "industry_strength": "強勢族群",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 57.1,
+        "change_pct": 2.71,
+        "foreign_lots": 608,
+        "trust_lots": 89,
+        "pe": 60.47,
+        "fin_trend": "改善",
+        "val5y": "偏低",
+        "inst20d": "偏多",
+        "industry": "強勢族群",
+        "margin_chg": 0.2,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "code": "6214",
+      "name": "精誠",
+      "entry_price": 214.0,
+      "score": 58.0,
+      "signals": {
+        "composite": 58.0,
+        "breakdown": {
+          "chips": 27.3,
+          "tech": 77.8,
+          "basic": 34.9,
+          "value": 86.7,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.08,
+          "industry_strength": "強勢族群",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 69.2,
+        "change_pct": 1.42,
+        "foreign_lots": -144,
+        "trust_lots": 0,
+        "pe": 21.68,
+        "fin_trend": "惡化",
+        "val5y": "偏高",
+        "inst20d": "混亂",
+        "industry": "強勢族群",
+        "margin_chg": 50.8,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "code": "2634",
+      "name": "漢翔",
+      "entry_price": 56.6,
+      "score": 54.1,
+      "signals": {
+        "composite": 54.1,
+        "breakdown": {
+          "chips": 51.7,
+          "tech": 42.2,
+          "basic": 36.3,
+          "value": 75.0,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.08,
+          "industry_strength": "強勢族群",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 63.8,
+        "change_pct": 3.47,
+        "foreign_lots": 2945,
+        "trust_lots": 3,
+        "pe": 22.37,
+        "fin_trend": "惡化",
+        "val5y": "偏低",
+        "inst20d": "混亂",
+        "industry": "強勢族群",
+        "margin_chg": 0.9,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "code": "4566",
+      "name": "時碩工業",
+      "entry_price": 75.5,
+      "score": 49.5,
+      "signals": {
+        "composite": 49.5,
+        "breakdown": {
+          "chips": 19.4,
+          "tech": 63.0,
+          "basic": 37.6,
+          "value": 74.2,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.08,
+          "industry_strength": "強勢族群",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 61.0,
+        "change_pct": 2.3,
+        "foreign_lots": -1225,
+        "trust_lots": 0,
+        "pe": 28.38,
+        "fin_trend": "改善",
+        "val5y": "偏低",
+        "inst20d": "偏空",
+        "industry": "強勢族群",
+        "margin_chg": 5.3,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "code": "2332",
+      "name": "友訊",
+      "entry_price": 20.1,
+      "score": 46.2,
+      "signals": {
+        "composite": 46.2,
+        "breakdown": {
+          "chips": 32.6,
+          "tech": 59.3,
+          "basic": 46.2,
+          "value": 33.3,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.08,
+          "industry_strength": "強勢族群",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 62.8,
+        "change_pct": 3.34,
+        "foreign_lots": 573,
+        "trust_lots": 0,
+        "pe": 0.0,
+        "fin_trend": "改善",
+        "val5y": "資料不足",
+        "inst20d": "混亂",
+        "industry": "強勢族群",
+        "margin_chg": 1.2,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "code": "6414",
+      "name": "樺漢",
+      "entry_price": 373.0,
+      "score": 45.5,
+      "signals": {
+        "composite": 45.5,
+        "breakdown": {
+          "chips": 59.1,
+          "tech": 50.5,
+          "basic": 39.2,
+          "value": 97.0,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 0.9,
+          "industry_strength": "弱勢族群",
+          "margin_chase_penalty": 0.85,
+          "profile": "balanced"
+        },
+        "rsi": 65.8,
+        "change_pct": 2.19,
+        "foreign_lots": -788,
+        "trust_lots": 65,
+        "pe": 15.01,
+        "fin_trend": "改善",
+        "val5y": "合理",
+        "inst20d": "混亂",
+        "industry": "弱勢族群",
+        "margin_chg": 1.1,
         "attn_mom": null,
         "attn_trend": null
       }
