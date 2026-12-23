@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 23:18",
+  "updated_at": "2026-12-23 23:11",
   "picks": [
     {
       "date": "2026-06-16",
@@ -58624,6 +58624,176 @@
         "inst20d": "混亂",
         "industry": "弱勢族群",
         "margin_chg": 1.1,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "code": "2006",
+      "name": "東和鋼鐵",
+      "entry_price": 89.5,
+      "score": 70.1,
+      "signals": {
+        "composite": 70.1,
+        "breakdown": {
+          "chips": 37.9,
+          "tech": 68.1,
+          "basic": 68.5,
+          "value": 97.1,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.08,
+          "industry_strength": "強勢族群",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 61.1,
+        "change_pct": 0.9,
+        "foreign_lots": -15,
+        "trust_lots": -154,
+        "pe": 10.68,
+        "fin_trend": "持平",
+        "val5y": "合理",
+        "inst20d": "混亂",
+        "industry": "強勢族群",
+        "margin_chg": 2.9,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "code": "6902",
+      "name": "GOGOLOOK",
+      "entry_price": 136.0,
+      "score": 65.8,
+      "signals": {
+        "composite": 65.8,
+        "breakdown": {
+          "chips": 47.1,
+          "tech": 67.6,
+          "basic": 93.3,
+          "value": 33.0,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.08,
+          "industry_strength": "強勢族群",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 58.1,
+        "change_pct": -3.55,
+        "foreign_lots": -96,
+        "trust_lots": 0,
+        "pe": 21.62,
+        "fin_trend": "持平",
+        "val5y": "偏低",
+        "inst20d": "混亂",
+        "industry": "強勢族群",
+        "margin_chg": -0.6,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "code": "2634",
+      "name": "漢翔",
+      "entry_price": 56.9,
+      "score": 60.8,
+      "signals": {
+        "composite": 60.8,
+        "breakdown": {
+          "chips": 59.8,
+          "tech": 66.8,
+          "basic": 34.9,
+          "value": 64.7,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.08,
+          "industry_strength": "強勢族群",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 64.4,
+        "change_pct": 0.53,
+        "foreign_lots": 1151,
+        "trust_lots": -3,
+        "pe": 22.49,
+        "fin_trend": "惡化",
+        "val5y": "偏低",
+        "inst20d": "混亂",
+        "industry": "強勢族群",
+        "margin_chg": 2.0,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "code": "3023",
+      "name": "信邦",
+      "entry_price": 315.0,
+      "score": 57.0,
+      "signals": {
+        "composite": 57.0,
+        "breakdown": {
+          "chips": 88.8,
+          "tech": 83.7,
+          "basic": 55.2,
+          "value": 65.4,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 0.9,
+          "industry_strength": "弱勢族群",
+          "margin_chase_penalty": 0.85,
+          "profile": "balanced"
+        },
+        "rsi": 67.2,
+        "change_pct": 3.96,
+        "foreign_lots": 72,
+        "trust_lots": 617,
+        "pe": 22.32,
+        "fin_trend": "改善",
+        "val5y": "合理",
+        "inst20d": "偏多",
+        "industry": "弱勢族群",
+        "margin_chg": 2.7,
+        "attn_mom": null,
+        "attn_trend": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "code": "4906",
+      "name": "正文",
+      "entry_price": 36.55,
+      "score": 41.5,
+      "signals": {
+        "composite": 41.5,
+        "breakdown": {
+          "chips": 10.1,
+          "tech": 65.6,
+          "basic": 42.2,
+          "value": 42.3,
+          "quality_penalty": 1.0,
+          "quality_flags": [],
+          "industry_factor": 1.08,
+          "industry_strength": "強勢族群",
+          "margin_chase_penalty": 1.0,
+          "profile": "balanced"
+        },
+        "rsi": 59.2,
+        "change_pct": -3.69,
+        "foreign_lots": -3682,
+        "trust_lots": 1,
+        "pe": 1218.33,
+        "fin_trend": "改善",
+        "val5y": "偏高",
+        "inst20d": "混亂",
+        "industry": "強勢族群",
+        "margin_chg": 6.5,
         "attn_mom": null,
         "attn_trend": null
       }
