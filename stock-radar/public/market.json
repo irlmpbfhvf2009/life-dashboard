@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-23 23:10",
+  "updated_at": "2026-12-24 23:05",
   "indices": [
     {
       "code": "^DJI",
       "name": "道瓊",
-      "value": 49888.53,
-      "change_pct": 0.18,
-      "date": "2026-12-23",
+      "value": 50420.96,
+      "change_pct": 0.63,
+      "date": "2026-12-24",
       "tw_proxy": false
     },
     {
       "code": "^GSPC",
       "name": "S&P 500",
-      "value": 7334.16,
-      "change_pct": -0.2,
-      "date": "2026-12-23",
+      "value": 7425.56,
+      "change_pct": 0.64,
+      "date": "2026-12-24",
       "tw_proxy": false
     },
     {
       "code": "^IXIC",
       "name": "那斯達克",
-      "value": 24857.04,
-      "change_pct": -0.64,
-      "date": "2026-12-23",
+      "value": 25227.83,
+      "change_pct": 0.79,
+      "date": "2026-12-24",
       "tw_proxy": false
     },
     {
       "code": "^SOX",
       "name": "費城半導體",
-      "value": 9657.08,
-      "change_pct": -4.63,
-      "date": "2026-12-23",
+      "value": 9871.93,
+      "change_pct": 0.41,
+      "date": "2026-12-24",
       "tw_proxy": false
     },
     {
       "code": "^VIX",
       "name": "VIX 恐慌指數",
-      "value": 16.77,
-      "change_pct": -1.35,
-      "date": "2026-12-23",
+      "value": 15.28,
+      "change_pct": -2.55,
+      "date": "2026-12-24",
       "tw_proxy": false
     },
     {
       "code": "TSM",
       "name": "台積電 ADR",
-      "value": 344.51,
-      "change_pct": -3.78,
-      "date": "2026-12-23",
+      "value": 352.74,
+      "change_pct": 0.82,
+      "date": "2026-12-24",
       "tw_proxy": true
     },
     {
       "code": "^TWII",
       "name": "台股加權(前日)",
-      "value": 37271.13,
-      "change_pct": -5.69,
-      "date": "2026-12-23",
+      "value": 38040.02,
+      "change_pct": 2.06,
+      "date": "2026-12-24",
       "tw_proxy": false
     }
   ]
