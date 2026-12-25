@@ -1,27 +1,6 @@
 {
-  "updated_at": "2026-12-24 23:06",
+  "updated_at": "2026-12-25 23:10",
   "stocks": {
-    "6446": {
-      "code": "6446",
-      "pe": 65.72,
-      "pb": 14.58,
-      "dividend_yield": 0.18,
-      "valuation_date": "2026-12-24",
-      "eps": 7.08,
-      "gross_margin": 96.84,
-      "op_margin": 40.32,
-      "net_margin": 37.67,
-      "report_date": "2026-09-30",
-      "debt_ratio": 16.76,
-      "roe_approx": 7.14,
-      "tags": [
-        "獲利",
-        "高ROE",
-        "高毛利",
-        "低負債"
-      ],
-      "fund_pass": false
-    },
     "3023": {
       "code": "3023",
       "pe": 21.93,
@@ -61,6 +40,27 @@
         "低負債"
       ],
       "fund_pass": true
+    },
+    "6446": {
+      "code": "6446",
+      "pe": 65.72,
+      "pb": 14.58,
+      "dividend_yield": 0.18,
+      "valuation_date": "2026-12-24",
+      "eps": 7.08,
+      "gross_margin": 96.84,
+      "op_margin": 40.32,
+      "net_margin": 37.67,
+      "report_date": "2026-09-30",
+      "debt_ratio": 16.76,
+      "roe_approx": 7.14,
+      "tags": [
+        "獲利",
+        "高ROE",
+        "高毛利",
+        "低負債"
+      ],
+      "fund_pass": false
     }
   }
 }
