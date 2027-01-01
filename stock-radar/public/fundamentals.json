@@ -1,29 +1,6 @@
 {
-  "updated_at": "2026-12-31 23:43",
+  "updated_at": "2027-01-02 00:02",
   "stocks": {
-    "2603": {
-      "code": "2603",
-      "pe": 7.38,
-      "pb": 0.96,
-      "dividend_yield": 5.9,
-      "valuation_date": "2026-12-31",
-      "eps": 21.53,
-      "gross_margin": 38.47,
-      "op_margin": 35.35,
-      "net_margin": 32.07,
-      "report_date": "2026-09-30",
-      "debt_ratio": 37.85,
-      "roe_approx": 7.45,
-      "tags": [
-        "獲利",
-        "高ROE",
-        "高毛利",
-        "低負債",
-        "殖利率>4%",
-        "本益比偏低"
-      ],
-      "fund_pass": true
-    },
     "2466": {
       "code": "2466",
       "pe": 0.0,
@@ -55,6 +32,29 @@
       "roe_approx": 4.69,
       "tags": [
         "獲利",
+        "殖利率>4%",
+        "本益比偏低"
+      ],
+      "fund_pass": true
+    },
+    "2603": {
+      "code": "2603",
+      "pe": 7.38,
+      "pb": 0.96,
+      "dividend_yield": 5.9,
+      "valuation_date": "2026-12-31",
+      "eps": 21.53,
+      "gross_margin": 38.47,
+      "op_margin": 35.35,
+      "net_margin": 32.07,
+      "report_date": "2026-09-30",
+      "debt_ratio": 37.85,
+      "roe_approx": 7.45,
+      "tags": [
+        "獲利",
+        "高ROE",
+        "高毛利",
+        "低負債",
         "殖利率>4%",
         "本益比偏低"
       ],
